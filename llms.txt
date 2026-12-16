@@ -1,0 +1,34 @@
+# Rahul Kavi
+
+> Staff Research Engineer/Scientist at ServiceNow in Kirkland, WA. Works on enterprise AI agents, LLM evaluation and observability, NLP and safety (translation, profanity detection, LlamaGuard, LoRA/PEFT fine-tuning), and production ML systems. PhD in Computer Science.
+
+## Experience
+- ServiceNow, Staff Research Engineer/Scientist (2022–present)
+- KLA, Senior AI Engineer/Algorithm Engineer/Research Scientist (2016–2022)
+- West Virginia University, Graduate Research Assistant/Teaching Assistant (2010–2016)
+- PhD and M.S. Computer Science, West Virginia University
+- B.Tech Computer Science and Engineering, JNTU, India
+
+## Skills
+- Agents and GenAI: Agent planning and orchestration, ReAct, MCP, LangChain, LangGraph, CrewAI, RAG, vLLM, LLM evaluation, LLM guardrails, LlamaGuard
+- NLP and fine-tuning: BERT-style models, LoRA, PEFT, machine translation, profanity detection
+- ML and vision: PyTorch, TensorFlow, scikit-learn, OpenCV, quantization, pruning, defect classification, activity recognition
+- Infrastructure: Python, C++, Java, JavaScript, FastAPI, Docker, REST APIs, FAISS, Pinecone, SQL
+
+## Selected Publications
+- Large Language Models (LLMs): Quantization — The IEEE Intelligent Informatics Bulletin (2024)
+- Improving Medical Abstract Classification Using PEFT-LoRA Fine-Tuned Large and Small Language Models — International Journal of Computing and Engineering (2024)
+- Applying deep neural networks and inertial measurement unit in recognizing irregular walking differences in the real world — Applied Ergonomics (2021)
+- Robot Foraging: Autonomous Sample Return in a Large Outdoor Environment — ICRA (2019)
+- Cataglyphis: An autonomous sample return rover — Journal of Field Robotics (2018)
+- Real-time drowsiness detection using wearable, lightweight brain sensing headbands — IET Intelligent Transport Systems (2017)
+- Multiview fusion for activity recognition using deep neural networks — Journal of Electronic Imaging (2016)
+- Real-time recognition of action sequences using a distributed video sensor network — Journal of Sensor and Actuator Networks (2013)
+
+## Links
+- [Website](https://rahulkavi.com/)
+- [Online courses](https://rahulkavi.com/online-courses.html)
+- [Google Scholar](https://scholar.google.com/citations?user=k4viOigAAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/rahulkavi/)
+- [GitHub](https://www.github.com/aceveggie)
+- [OpenCV](https://github.com/opencv/opencv)

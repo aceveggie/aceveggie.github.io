@@ -20,22 +20,26 @@ description: Staff Research Engineer/Scientist | Machine Learning Engineer | PhD
 
 I build enterprise AI agents and applied machine learning systems, with experience across generative AI, NLP, deep learning, and computer vision. At ServiceNow, my work focuses on agent planning, orchestration, ReAct-style task execution, permission-aware tool use, and evaluation of agent behavior across task success, robustness, latency, cost, and model compatibility.
 
-Previously at KLA, I worked on machine learning and computer vision for semiconductor defect inspection. I hold a PhD in Computer Science from West Virginia University, where my research focused on activity recognition, multi-view sensor fusion, and image classification.
+Previously at KLA, I spent several years building and deploying deep learning and computer vision systems for semiconductor defect inspection. I hold a PhD and MS in Computer Science from West Virginia University, where my research focused on activity recognition, multi-view sensor fusion, and image classification, and a B.Tech in Computer Science from JNTU, India.
 
 ## Current Focus
 
 <div class="focus-grid">
   <div>
     <h3>Enterprise AI Agents</h3>
-    <p>Planning, orchestration, tool selection, task execution, and recovery from failed attempts.</p>
+    <p>Planning, orchestration, tool selection, task execution, MCP integrations, and recovery from failed attempts.</p>
   </div>
   <div>
     <h3>LLM Evaluation</h3>
-    <p>Task success, failure modes, cross-model behavior, latency, and cost tradeoffs.</p>
+    <p>Task success, failure modes, cross-model behavior, observability, latency, and cost tradeoffs.</p>
+  </div>
+  <div>
+    <h3>NLP and Safety</h3>
+    <p>Translation, profanity detection, LlamaGuard-style guardrails, and LoRA/PEFT fine-tuning of encoder models.</p>
   </div>
   <div>
     <h3>Production ML</h3>
-    <p>FastAPI services, Docker packaging, REST APIs, and product-facing ML integration.</p>
+    <p>FastAPI services, Docker packaging, REST APIs, model optimization, and product-facing ML integration.</p>
   </div>
   <div>
     <h3>Computer Vision</h3>
@@ -45,17 +49,18 @@ Previously at KLA, I worked on machine learning and computer vision for semicond
 
 ## Experience Highlights
 
-- **ServiceNow:** Developed AI Agent Studio capabilities for planning, orchestration, and task execution; evaluated behavior across supported LLMs.
-- **KLA:** Built deep learning workflows for silicon-wafer defect classification and worked with engineering teams to integrate ML into products.
+- **ServiceNow:** Developed AI Agent Studio capabilities for planning, orchestration, and task execution; built observability and evaluation for agent workflows across supported LLMs; prototyped multi-agent and MCP-based systems. Also worked on language translation, profanity detection, LlamaGuard-based content safety, and parameter-efficient fine-tuning (LoRA/PEFT) of BERT-style models.
+- **KLA:** Built deep learning workflows for silicon-wafer defect classification, monitored models for drift, improved inference speed with quantization and pruning, and worked with engineering teams to ship ML across products.
 - **OpenCV:** Contributed to the open-source computer vision library used widely across research and production systems.
-- **West Virginia University:** Researched computer vision and activity recognition using cameras, wearable sensors, and edge devices.
+- **West Virginia University:** Researched computer vision and activity recognition using cameras, wearable sensors, and embedded devices, including driver-assistance and operator-safety applications.
 
 ## Tech Stack
 
 | Area | Technologies |
 | --- | --- |
 | Languages | Python, C++, Java, JavaScript, Bash |
-| Generative AI and Agents | LangChain, LangGraph, MCP, RAG, LLM guardrails |
+| Generative AI and Agents | LangChain, LangGraph, CrewAI, MCP, RAG, vLLM, LLM guardrails, LlamaGuard |
+| NLP and Fine-tuning | BERT-style models, LoRA, PEFT, machine translation, content moderation |
 | ML and Vision | PyTorch, TensorFlow, scikit-learn, OpenCV |
 | Data and Retrieval | NumPy, Pandas, SciPy, FAISS, Pinecone, SQL |
 | Services and Tooling | FastAPI, Docker, REST APIs, Git |
